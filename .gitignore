@@ -1,0 +1,10 @@
+out/
+node_modules/
+.vscode/
+.env.*.local
+Thumbs.db
+build/
+target/
+__pycache__/
+.venv/
+*.pyc
