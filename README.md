@@ -1,0 +1,1 @@
+Scans git diff stdin for added EML attachment filenames and outputs a compact JSON array, returning an empty list on empty input.
